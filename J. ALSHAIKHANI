@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">مدونة جهاد الشيخاني الشخصية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            direction: rtl;
+            text-align: right;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+        }
+        .card {
+            background-color: #161b22;
+            border-radius: 12px;
+            padding: 32px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            margin-bottom: 24px;
+        }
+        .accent-color {
+            color: #58a6ff;
+        }
+        .text-gradient {
+            background: linear-gradient(90deg, #58a6ff, #8b949e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        h1, h2, h3 {
+            font-weight: 700;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 12px 24px;
+            background-color: #21262d;
+            border-radius: 9999px;
+            border: 1px solid #30363d;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .btn:hover {
+            background-color: #30363d;
+        }
+        .btn-primary {
+            background-color: #58a6ff;
+            color: #fff;
+            border-color: #58a6ff;
+        }
+        .btn-primary:hover {
+            background-color: #4a90e2;
+        }
+        .spinner {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid #fff;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="p-6 md:p-10">
+    <header class="flex justify-end p-4">
+        <button id="lang-switch-btn" class="btn text-white">English</button>
+    </header>
+
+    <main class="container">
+        <!-- Header Section -->
+        <header class="text-center py-12 mb-8">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-2 tracking-wide">
+                <span id="first-name" class="text-gradient">جهاد</span>
+                <span id="last-name" class="text-white">الشيخاني</span>
+            </h1>
+            <p id="main-subtitle" class="text-lg md:text-xl text-gray-400 leading-relaxed">قائد عمليات ومشاريع استراتيجي</p>
+        </header>
+
+        <!-- About Me Section -->
+        <section id="about" class="card">
+            <h2 id="about-title" class="text-3xl font-bold mb-4">الملخص الاحترافي</h2>
+            <p id="summaryText" class="text-gray-300 leading-relaxed">قائد عمليات ومشاريع استراتيجي وموجه نحو تحقيق النتائج في قطاع الاختبارات غير الإتلافية (NDT). أمتلك سجلاً حافلاً في تحويل التحديات التشغيلية المعقدة إلى فرص نمو مربحة. خبير في قيادة الفرق متعددة الوظائف، وتحسين كفاءة العمليات، وتطبيق أعلى معايير الجودة والسلامة لضمان تجاوز أهداف المشاريع. أتميز بقدرتي على الموازنة بين الدقة الفنية والإدارة المالية، مما أدى إلى تحقيق وفورات كبيرة في التكاليف وزيادة رضا العملاء وولائهم. أسعى لتطبيق رؤيتي القيادية في منصب مدير العمليات للمساهمة في تحقيق النجاح المستدام للشركة.</p>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="mb-8">
+            <h2 id="achievements-title" class="text-3xl font-bold mb-6">إنجازاتي وقصص نجاحي</h2>
+            
+            <!-- Achievement 1 Card -->
+            <div class="card">
+                <h3 id="ach1-title" class="text-2xl font-bold mb-2 accent-color">تحويل ضغط العميل إلى فرصة لزيادة الإيرادات والجودة</h3>
+                <p id="ach1-subtitle" class="text-gray-400 mb-2">**المشروع:** فحص متقدم لخزان نفط استراتيجي.</p>
+                <p id="ach1-desc" class="text-gray-300 leading-relaxed">تسلمت قيادة المشروع بشكل طارئ وطالب العميل بإنجازه خلال 4 أيام. قمت بإعادة تعريف معيار الجودة وتصميم استراتيجية تنفيذ جديدة أثبتت للعميل أنها الأفضل لسلامة أصوله. تم تمديد مدة المشروع من 4 إلى 7 أيام، مما أدى إلى زيادة الإيرادات بنسبة **75%** وتعزيز ثقة العميل.</p>
+            </div>
+
+            <!-- Achievement 2 Card -->
+            <div class="card">
+                <h3 id="ach2-title" class="text-2xl font-bold mb-2 accent-color">بناء فريق عالي الأداء من الصفر في وقت قياسي</h3>
+                <p id="ach2-subtitle" class="text-gray-400 mb-2">**التحدي:** نقص حاد في الفنيين المؤهلين لمشروع حاسم.</p>
+                <p id="ach2-desc" class="text-gray-300 leading-relaxed">واجهت مشكلة نقص الفنيين المؤهلين لمشروع معالجة حرارية عاجل. بدلاً من استئجار فنيين خارجيين بتكلفة باهظة، قمت بتصميم وتنفيذ خطة تدريب مكثفة للمساعدين. نجحت في تأهيلهم بنسبة **90%** للقيام بالمهام المعقدة، مما وفر على الشركة تكاليف كبيرة وضمن استمرارية العمل بكفاءة.</p>
+            </div>
+
+            <!-- Achievement 3 Card -->
+            <div class="card">
+                <h3 id="ach3-title" class="text-2xl font-bold mb-2 accent-color">تحقيق الكفاءة التشغيلية وخفض التكاليف بنسبة 25%</h3>
+                <p id="ach3-subtitle" class="text-gray-400 mb-2">**المشروع:** مشروع معالجة حرارية يتطلب جودة عالية في إطار زمني ضيق.</p>
+                <p id="ach3-desc" class="text-gray-300 leading-relaxed">قمت بتحليل متطلبات المشروع واقترحت خطة بديلة تعتمد على نظام الورديات المزدوجة. أدت هذه الخطة إلى تسليم المشروع في الوقت المحدد مع تحقيق وفر في التكاليف بنسبة تتراوح بين **20% و 25%** عن طريق تحسين الخدمات اللوجستية.</p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="card">
+            <h2 id="skills-title" class="text-3xl font-bold mb-4">كفاءاتي الأساسية</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-gray-300">
+                <div class="p-4 bg-gray-800 rounded-md">
+                    <p id="skill1-title" class="font-bold text-lg mb-1 accent-color">القيادة والإدارة</p>
+                    <p id="skill1-desc" class="text-sm">إدارة المشاريع، التخطيط الاستراتيجي، قيادة وتطوير الفرق، إدارة الميزانيات، حل المشكلات.</p>
+                </div>
+                <div class="p-4 bg-gray-800 rounded-md">
+                    <p id="skill2-title" class="font-bold text-lg mb-1 accent-color">التحليل والتفكير</p>
+                    <p id="skill2-desc" class="text-sm">اتخاذ القرارات المبنية على البيانات، تحليل المخاطر، التفكير الاستراتيجي، التفاوض.</p>
+                </div>
+                <div class="p-4 bg-gray-800 rounded-md">
+                    <p id="skill3-title" class="font-bold text-lg mb-1 accent-color">الخبرة الفنية</p>
+                    <p id="skill3-desc" class="text-sm">معرفة عميقة بتقنيات NDT، إدارة الجودة الشاملة، تطبيق معايير السلامة.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audio Section -->
+        <section id="audio-summary" class="card text-center">
+            <h2 id="audio-title" class="text-3xl font-bold mb-4">ملخص صوتي ✨</h2>
+            <p id="audio-desc" class="text-gray-400 mb-6">استمع إلى ملخص صوتي عن مسيرتي المهنية وإنجازاتي.</p>
+            <div class="flex items-center justify-center">
+                <button id="playAudioBtn" class="btn btn-primary">
+                    <span id="audioBtnText">تشغيل الملخص</span>
+                </button>
+            </div>
+            <p id="audioStatus" class="mt-4 text-sm text-gray-400"></p>
+        </section>
+
+        <!-- Ask the Strategic Leader Section -->
+        <section id="ask-expert" class="card">
+            <h2 id="ask-title" class="text-3xl font-bold mb-4">اسأل القائد الاستراتيجي ✨</h2>
+            <p id="ask-desc-main" class="text-gray-400 mb-2 leading-relaxed">اطرح سؤالاً عن إدارة العمليات، المشاريع، أو الاختبارات غير الإتلافية لتحصل على إجابة من خبرتي.</p>
+            <p id="ask-desc-sub" class="text-sm text-gray-500 mb-6 leading-relaxed">قمت أنا جهاد الشيخاني ببرمجة هذا الذكاء الاصطناعي بناءً على استراتيجياتي الخاصة لكي يقوم بالإجابة بنفس نمط تفكيري.</p>
+            <textarea id="questionInput" rows="4" class="w-full p-4 rounded-lg bg-gray-800 text-gray-200 focus:outline-none focus:ring-2 focus:ring-blue-500 mb-4" placeholder="اكتب سؤالك هنا..."></textarea>
+            <button id="askBtn" class="btn btn-primary w-full md:w-auto">
+                <span id="askBtnText">اسأل</span>
+            </button>
+            <div id="answerContainer" class="mt-6 p-4 bg-gray-800 rounded-lg text-gray-300 whitespace-pre-wrap">
+                <p id="initial-answer-text" class="text-gray-500">الإجابة ستظهر هنا...</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const API_KEY = "";
+        const APP_ID = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        let generatedAudioUrl = null;
+
+        const langSwitchBtn = document.getElementById('lang-switch-btn');
+        const summaryText = document.getElementById('summaryText');
+        const playAudioBtn = document.getElementById('playAudioBtn');
+        const audioBtnText = document.getElementById('audioBtnText');
+        const audioStatus = document.getElementById('audioStatus');
+        const questionInput = document.getElementById('questionInput');
+        const askBtn = document.getElementById('askBtn');
+        const askBtnText = document.getElementById('askBtnText');
+        const answerContainer = document.getElementById('answerContainer');
+        const initialAnswerText = document.getElementById('initial-answer-text');
+
+        const content = {
+            ar: {
+                pageTitle: "مدونة جهاد الشيخاني الشخصية",
+                firstName: "جهاد",
+                lastName: "الشيخاني",
+                mainSubtitle: "قائد عمليات ومشاريع استراتيجي",
+                aboutTitle: "الملخص الاحترافي",
+                summaryText: "قائد عمليات ومشاريع استراتيجي وموجه نحو تحقيق النتائج في قطاع الاختبارات غير الإتلافية (NDT). أمتلك سجلاً حافلاً في تحويل التحديات التشغيلية المعقدة إلى فرص نمو مربحة. خبير في قيادة الفرق متعددة الوظائف، وتحسين كفاءة العمليات، وتطبيق أعلى معايير الجودة والسلامة لضمان تجاوز أهداف المشاريع. أتميز بقدرتي على الموازنة بين الدقة الفنية والإدارة المالية، مما أدى إلى تحقيق وفورات كبيرة في التكاليف وزيادة رضا العملاء وولائهم. أسعى لتطبيق رؤيتي القيادية في منصب مدير العمليات للمساهمة في تحقيق النجاح المستدام للشركة.",
+                achievementsTitle: "إنجازاتي وقصص نجاحي",
+                ach1Title: "تحويل ضغط العميل إلى فرصة لزيادة الإيرادات والجودة",
+                ach1Subtitle: "**المشروع:** فحص متقدم لخزان نفط استراتيجي.",
+                ach1Desc: "تسلمت قيادة المشروع بشكل طارئ وطالب العميل بإنجازه خلال 4 أيام. قمت بإعادة تعريف معيار الجودة وتصميم استراتيجية تنفيذ جديدة أثبتت للعميل أنها الأفضل لسلامة أصوله. تم تمديد مدة المشروع من 4 إلى 7 أيام، مما أدى إلى زيادة الإيرادات بنسبة **75%** وتعزيز ثقة العميل.",
+                ach2Title: "بناء فريق عالي الأداء من الصفر في وقت قياسي",
+                ach2Subtitle: "**التحدي:** نقص حاد في الفنيين المؤهلين لمشروع حاسم.",
+                ach2Desc: "واجهت مشكلة نقص الفنيين المؤهلين لمشروع معالجة حرارية عاجل. بدلاً من استئجار فنيين خارجيين بتكلفة باهظة، قمت بتصميم وتنفيذ خطة تدريب مكثفة للمساعدين. نجحت في تأهيلهم بنسبة **90%** للقيام بالمهام المعقدة، مما وفر على الشركة تكاليف كبيرة وضمن استمرارية العمل بكفاءة.",
+                ach3Title: "تحقيق الكفاءة التشغيلية وخفض التكاليف بنسبة 25%",
+                ach3Subtitle: "**المشروع:** مشروع معالجة حرارية يتطلب جودة عالية في إطار زمني ضيق.",
+                ach3Desc: "قمت بتحليل متطلبات المشروع واقترحت خطة بديلة تعتمد على نظام الورديات المزدوجة. أدت هذه الخطة إلى تسليم المشروع في الوقت المحدد مع تحقيق وفر في التكاليف بنسبة تتراوح بين **20% و 25%** عن طريق تحسين الخدمات اللوجستية.",
+                skillsTitle: "كفاءاتي الأساسية",
+                skill1Title: "القيادة والإدارة",
+                skill1Desc: "إدارة المشاريع، التخطيط الاستراتيجي، قيادة وتطوير الفرق، إدارة الميزانيات، حل المشكلات.",
+                skill2Title: "التحليل والتفكير",
+                skill2Desc: "اتخاذ القرارات المبنية على البيانات، تحليل المخاطر، التفكير الاستراتيجي، التفاوض.",
+                skill3Title: "الخبرة الفنية",
+                skill3Desc: "معرفة عميقة بتقنيات NDT، إدارة الجودة الشاملة، تطبيق معايير السلامة.",
+                audioTitle: "ملخص صوتي ✨",
+                audioDesc: "استمع إلى ملخص صوتي عن مسيرتي المهنية وإنجازاتي.",
+                audioBtnText: "تشغيل الملخص",
+                audioStatus: "",
+                askTitle: "اسأل القائد الاستراتيجي ✨",
+                askDescMain: "اطرح سؤالاً عن إدارة العمليات، المشاريع، أو الاختبارات غير الإتلافية لتحصل على إجابة من خبرتي.",
+                askDescSub: "قمت أنا جهاد الشيخاني ببرمجة هذا الذكاء الاصطناعي بناءً على استراتيجياتي الخاصة لكي يقوم بالإجابة بنفس نمط تفكيري.",
+                questionInputPlaceholder: "اكتب سؤالك هنا...",
+                askBtnText: "اسأل",
+                initialAnswerText: "الإجابة ستظهر هنا...",
+                langBtnText: "English",
+                audioTextToGen: "الملخص الاحترافي: قائد عمليات ومشاريع استراتيجي وموجه نحو تحقيق النتائج في قطاع الاختبارات غير الإتلافية. أمتلك سجلاً حافلاً في تحويل التحديات التشغيلية المعقدة إلى فرص نمو مربحة. خبير في قيادة الفرق متعددة الوظائف، وتحسين كفاءة العمليات، وتطبيق أعلى معايير الجودة والسلامة لضمان تجاوز أهداف المشاريع. أتميز بقدرتي على الموازنة بين الدقة الفنية والإدارة المالية، مما أدى إلى تحقيق وفورات كبيرة في التكاليف وزيادة رضا العملاء وولائهم. أسعى لتطبيق رؤيتي القيادية في منصب مدير العمليات للمساهمة في تحقيق النجاح المستدام للشركة.",
+                askPrompts: {
+                    user: (q) => `أجب عن السؤال التالي كجهاد الشيخاني: "${q}"`,
+                    system: "أجب كقائد عمليات استراتيجي وخبير في مجال الاختبارات غير الإتلافية (NDT)، مع التركيز على تحويل التحديات إلى فرص استراتيجية. يجب أن ترتكز إجاباتك على مبادئك الأساسية: 1) إعطاء الأولوية للجودة والدقة على حساب السرعة، 2) حل المشكلات بأسلوب استباقي يضمن تحقيق مكاسب طويلة الأجل، 3) بناء وتطوير الكفاءات الداخلية لتعزيز الولاء والكفاءة، 4) اتخاذ قرارات مبنية على الربحية الشاملة والتوفير الذكي. اجعل الإجابات موجزة، مباشرة، واحترافية للغاية، وكأنها صادرة منك مباشرةً."
+                }
+            },
+            en: {
+                pageTitle: "Jehad Alshaikhani Personal Blog",
+                firstName: "Jehad",
+                lastName: "Alshaikhani",
+                mainSubtitle: "Strategic Operations & Project Leader",
+                aboutTitle: "Professional Summary",
+                summaryText: "A results-oriented Strategic Operations and Project Leader in the field of Non-Destructive Testing (NDT), with a proven track record of transforming complex operational challenges into profitable growth opportunities. Expert in leading cross-functional teams, optimizing process efficiency, and implementing the highest quality and safety standards to exceed project goals. I am adept at balancing technical precision with financial management, which has led to significant cost savings and increased client satisfaction and loyalty. My goal is to apply my leadership vision as an Operations Manager to contribute to the company's long-term success.",
+                achievementsTitle: "My Achievements & Success Stories",
+                ach1Title: "Turning Client Pressure into a Revenue and Quality Opportunity",
+                ach1Subtitle: "**Project:** Advanced inspection of a strategic oil tank.",
+                ach1Desc: "I took over a critical project on an emergency basis with a client demanding completion in 4 days. I redefined the quality standard and designed a new execution strategy that proved to the client it was best for the asset's safety. The project duration was extended from 4 to 7 days, which led to a **75%** increase in revenue and enhanced client trust.",
+                ach2Title: "Building a High-Performance Team from Scratch in Record Time",
+                ach2Subtitle: "**Challenge:** Acute shortage of qualified technicians for a crucial project.",
+                ach2Desc: "I faced a critical shortage of qualified technicians for an urgent heat treatment project. Instead of hiring expensive external technicians, I designed and implemented an intensive training plan for assistants. I successfully qualified them to perform complex tasks at a **90%** proficiency level, saving the company significant costs and ensuring business continuity.",
+                ach3Title: "Achieving Operational Efficiency & Reducing Costs by 25%",
+                ach3Subtitle: "**Project:** A heat treatment project requiring high quality within a tight timeframe.",
+                ach3Desc: "I analyzed project requirements and proposed an alternative plan using a double-shift system. This led to the project being delivered on time while achieving cost savings of **20% to 25%** by optimizing logistics.",
+                skillsTitle: "Core Competencies",
+                skill1Title: "Leadership & Management",
+                skill1Desc: "Project Management, Strategic Planning, Team Leadership & Development, Budget Management, Problem-Solving.",
+                skill2Title: "Analysis & Strategic Thinking",
+                skill2Desc: "Data-driven Decision Making, Risk Analysis, Strategic Thinking, Negotiation.",
+                skill3Title: "Technical Expertise",
+                skill3Desc: "In-depth knowledge of NDT techniques, Total Quality Management, Safety Standards Implementation.",
+                audioTitle: "Audio Summary ✨",
+                audioDesc: "Listen to an audio summary of my professional journey and achievements.",
+                audioBtnText: "Play Summary",
+                audioStatus: "",
+                askTitle: "Ask the Strategic Leader ✨",
+                askDescMain: "Ask me a question about operations, projects, or NDT to get an answer from my experience.",
+                askDescSub: "I, Jehad Alshaikhani, have programmed this AI with my personal strategies to ensure it responds in the same style as my own thinking.",
+                questionInputPlaceholder: "Type your question here...",
+                askBtnText: "Ask",
+                initialAnswerText: "The answer will appear here...",
+                langBtnText: "العربية",
+                audioTextToGen: "Professional Summary: A results-oriented Strategic Operations and Project Leader in the field of Non-Destructive Testing. I have a proven track record of transforming complex operational challenges into profitable growth opportunities. My first achievement is turning client pressure into a revenue and quality opportunity. My second achievement is building a high-performance team from scratch in record time. My third achievement is achieving operational efficiency and reducing costs by 25%.",
+                askPrompts: {
+                    user: (q) => `Answer the following question as Jehad Alshaikhani: "${q}"`,
+                    system: "Answer as a strategic operations leader and expert in Non-Destructive Testing (NDT), focusing on turning challenges into strategic opportunities. Your answers should be based on your core principles: 1) Prioritizing quality and accuracy over speed, 2) Proactively solving problems to ensure long-term gains, 3) Building and developing internal capabilities to enhance loyalty and efficiency, 4) Making decisions based on overall profitability and smart savings. Make the answers concise, direct, and highly professional, as if they came directly from you."
+                }
+            }
+        };
+
+        function updateContent(lang) {
+            const currentContent = content[lang];
+            document.getElementById('page-title').innerText = currentContent.pageTitle;
+            document.getElementById('first-name').innerText = currentContent.firstName;
+            document.getElementById('last-name').innerText = currentContent.lastName;
+            document.getElementById('main-subtitle').innerText = currentContent.mainSubtitle;
+            document.getElementById('about-title').innerText = currentContent.aboutTitle;
+            document.getElementById('summaryText').innerText = currentContent.summaryText;
+            document.getElementById('achievements-title').innerText = currentContent.achievementsTitle;
+            document.getElementById('ach1-title').innerText = currentContent.ach1Title;
+            document.getElementById('ach1-subtitle').innerHTML = currentContent.ach1Subtitle;
+            document.getElementById('ach1-desc').innerText = currentContent.ach1Desc;
+            document.getElementById('ach2-title').innerText = currentContent.ach2Title;
+            document.getElementById('ach2-subtitle').innerHTML = currentContent.ach2Subtitle;
+            document.getElementById('ach2-desc').innerText = currentContent.ach2Desc;
+            document.getElementById('ach3-title').innerText = currentContent.ach3Title;
+            document.getElementById('ach3-subtitle').innerHTML = currentContent.ach3Subtitle;
+            document.getElementById('ach3-desc').innerText = currentContent.ach3Desc;
+            document.getElementById('skills-title').innerText = currentContent.skillsTitle;
+            document.getElementById('skill1-title').innerText = currentContent.skill1Title;
+            document.getElementById('skill1-desc').innerText = currentContent.skill1Desc;
+            document.getElementById('skill2-title').innerText = currentContent.skill2Title;
+            document.getElementById('skill2-desc').innerText = currentContent.skill2Desc;
+            document.getElementById('skill3-title').innerText = currentContent.skill3Title;
+            document.getElementById('skill3-desc').innerText = currentContent.skill3Desc;
+            document.getElementById('audio-title').innerText = currentContent.audioTitle;
+            document.getElementById('audio-desc').innerText = currentContent.audioDesc;
+            document.getElementById('audioBtnText').innerText = currentContent.audioBtnText;
+            document.getElementById('audioStatus').innerText = currentContent.audioStatus;
+            document.getElementById('ask-title').innerText = currentContent.askTitle;
+            document.getElementById('ask-desc-main').innerText = currentContent.askDescMain;
+            document.getElementById('ask-desc-sub').innerText = currentContent.askDescSub;
+            document.getElementById('questionInput').placeholder = currentContent.questionInputPlaceholder;
+            document.getElementById('askBtnText').innerText = currentContent.askBtnText;
+            document.getElementById('initial-answer-text').innerText = currentContent.initialAnswerText;
+            langSwitchBtn.innerText = currentContent.langBtnText;
+
+            document.documentElement.lang = lang;
+            document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+            document.body.style.textAlign = (lang === 'ar') ? 'right' : 'left';
+        }
+
+        langSwitchBtn.addEventListener('click', () => {
+            const currentLang = document.documentElement.lang;
+            const newLang = (currentLang === 'ar') ? 'en' : 'ar';
+            updateContent(newLang);
+        });
+
+        async function generateAudio(text) {
+            const audioPayload = {
+                contents: [{
+                    parts: [{ text: text }]
+                }],
+                generationConfig: {
+                    responseModalities: ["AUDIO"],
+                    speechConfig: {
+                        voiceConfig: {
+                            prebuiltVoiceConfig: { voiceName: "Rasalgethi" }
+                        }
+                    }
+                },
+                model: "gemini-2.5-flash-preview-tts"
+            };
+
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${API_KEY}`;
+            
+            try {
+                let response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(audioPayload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                const part = result?.candidates?.[0]?.content?.parts?.[0];
+                const audioData = part?.inlineData?.data;
+                const mimeType = part?.inlineData?.mimeType;
+
+                if (audioData && mimeType && mimeType.startsWith("audio/")) {
+                    const sampleRate = parseInt(mimeType.match(/rate=(\d+)/)[1], 10);
+                    const pcmData = base64ToArrayBuffer(audioData);
+                    const pcm16 = new Int16Array(pcmData);
+                    const wavBlob = pcmToWav(pcm16, sampleRate);
+                    return URL.createObjectURL(wavBlob);
+                } else {
+                    throw new Error('No audio data received or invalid mime type.');
+                }
+            } catch (error) {
+                console.error('Error generating audio:', error);
+                throw error;
+            }
+        }
+
+        function base64ToArrayBuffer(base64) {
+            const binaryString = atob(base64);
+            const len = binaryString.length;
+            const bytes = new Uint8Array(len);
+            for (let i = 0; i < len; i++) {
+                bytes[i] = binaryString.charCodeAt(i);
+            }
+            return bytes.buffer;
+        }
+
+        function pcmToWav(pcmData, sampleRate) {
+            const pcm16 = pcmData;
+            const pcm16Buffer = pcm16.buffer;
+            
+            const numChannels = 1;
+            const numSamples = pcm16.length;
+            const sampleSize = 2;
+            const byteRate = sampleRate * numChannels * sampleSize;
+
+            const wavHeader = new ArrayBuffer(44);
+            const view = new DataView(wavHeader);
+
+            writeString(view, 0, 'RIFF');
+            view.setUint32(4, 36 + pcm16Buffer.byteLength, true);
+            writeString(view, 8, 'WAVE');
+            writeString(view, 12, 'fmt ');
+            view.setUint32(16, 16, true);
+            view.setUint16(20, 1, true);
+            view.setUint16(22, numChannels, true);
+            view.setUint32(24, sampleRate, true);
+            view.setUint32(28, byteRate, true);
+            view.setUint16(32, numChannels * sampleSize, true);
+            view.setUint16(34, sampleSize * 8, true);
+            writeString(view, 36, 'data');
+            view.setUint32(40, pcm16Buffer.byteLength, true);
+
+            const combinedBuffer = new Uint8Array(44 + pcm16Buffer.byteLength);
+            combinedBuffer.set(new Uint8Array(wavHeader), 0);
+            combinedBuffer.set(new Uint8Array(pcm16Buffer), 44);
+
+            return new Blob([combinedBuffer], { type: 'audio/wav' });
+        }
+
+        function writeString(view, offset, string) {
+            for (let i = 0; i < string.length; i++) {
+                view.setUint8(offset + i, string.charCodeAt(i));
+            }
+        }
+
+        playAudioBtn.addEventListener('click', async () => {
+            const currentLang = document.documentElement.lang;
+            const audioText = content[currentLang].audioTextToGen;
+
+            if (generatedAudioUrl) {
+                const audioPlayer = new Audio(generatedAudioUrl);
+                audioPlayer.play();
+                audioStatus.innerText = (currentLang === 'ar') ? 'جاري تشغيل الملخص الصوتي...' : 'Playing audio summary...';
+                audioPlayer.onended = () => {
+                    audioStatus.innerText = (currentLang === 'ar') ? 'تم تشغيل الملخص بنجاح.' : 'Summary played successfully.';
+                };
+                return;
+            }
+
+            audioStatus.innerText = (currentLang === 'ar') ? 'جاري إعداد الملخص الصوتي...' : 'Preparing audio summary...';
+            audioBtnText.innerHTML = '<span class="spinner"></span>';
+            playAudioBtn.disabled = true;
+
+            try {
+                generatedAudioUrl = await generateAudio(audioText);
+                
+                audioStatus.innerText = (currentLang === 'ar') ? 'الملخص الصوتي جاهز. اضغط مرة أخرى للتشغيل.' : 'Audio summary ready. Press again to play.';
+                audioBtnText.innerText = (currentLang === 'ar') ? 'تشغيل الملخص' : 'Play Summary';
+            } catch (error) {
+                console.error('Error in audio generation:', error);
+                audioStatus.innerText = (currentLang === 'ar') ? 'حدث خطأ. يرجى المحاولة لاحقاً.' : 'An error occurred. Please try again later.';
+                audioStatus.classList.remove('text-gray-400');
+                audioStatus.classList.add('text-red-500');
+            } finally {
+                playAudioBtn.disabled = false;
+                audioBtnText.innerHTML = `<span id="audioBtnText">${content[currentLang].audioBtnText}</span>`;
+            }
+        });
+
+        async function callGeminiAPI(prompt, systemInstruction) {
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+            };
+            if (systemInstruction) {
+                payload.systemInstruction = { parts: [{ text: systemInstruction }] };
+            }
+
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${API_KEY}`;
+            
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+
+                const result = await response.json();
+                return result?.candidates?.[0]?.content?.parts?.[0]?.text;
+            } catch (error) {
+                console.error('Error calling Gemini API:', error);
+                return 'حدث خطأ. يرجى المحاولة لاحقاً.';
+            }
+        }
+
+        askBtn.addEventListener('click', async () => {
+            const question = questionInput.value.trim();
+            const currentLang = document.documentElement.lang;
+            const langContent = content[currentLang];
+
+            if (!question) {
+                answerContainer.innerText = langContent.initialAnswerText;
+                return;
+            }
+
+            askBtnText.innerText = '';
+            askBtn.innerHTML = '<span class="spinner"></span>';
+            askBtn.disabled = true;
+            answerContainer.innerText = (currentLang === 'ar') ? 'جاري التفكير في الإجابة...' : 'Thinking...';
+
+            const userPrompt = langContent.askPrompts.user(question);
+            const systemInstruction = langContent.askPrompts.system;
+
+            const answer = await callGeminiAPI(userPrompt, systemInstruction);
+
+            answerContainer.innerText = answer || langContent.initialAnswerText;
+            askBtnText.innerText = langContent.askBtnText;
+            askBtn.innerHTML = `<span id="askBtnText">${langContent.askBtnText}</span>`;
+            askBtn.disabled = false;
+        });
+
+        updateContent('ar');
+    </script>
+</body>
+</html>
